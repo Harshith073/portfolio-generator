@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="{{tagline}}">
+    <title>{{name}} - Portfolio</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">{{name}}</div>
+            <ul class="nav-menu">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Hi, I'm {{name}}</h1>
+                <p class="hero-subtitle">{{title}}</p>
+                <p class="hero-tagline">{{tagline}}</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                {{about}}
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                {{#each projects}}
+                <div class="project-card">
+                    <h3 class="project-title">{{name}}</h3>
+                    <p class="project-description">{{description}}</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">{{technologies}}</span>
+                    </div>
+                    {{#if url}}
+                    <div class="project-links">
+                        <a href="{{url}}" class="project-link" target="_blank">View Project →</a>
+                    </div>
+                    {{/if}}
+                    {{#if github}}
+                    <div class="project-links">
+                        <a href="{{github}}" class="project-link" target="_blank">GitHub →</a>
+                    </div>
+                    {{/if}}
+                </div>
+                {{/each}}
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-grid">
+                {{#each skills}}
+                <div class="skill-item">
+                    <h4>{{category}}</h4>
+                    <p>{{items}}</p>
+                </div>
+                {{/each}}
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Experience</h2>
+            <div class="timeline">
+                {{#each experience}}
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>{{position}}</h3>
+                        <h4>{{company}}</h4>
+                        <p class="timeline-period">{{period}}</p>
+                        <p class="timeline-description">{{description}}</p>
+                    </div>
+                </div>
+                {{/each}}
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <p class="contact-text">I'm always open to new opportunities and collaborations.</p>
+                <div class="contact-links">
+                    {{#if email}}
+                    <a href="mailto:{{email}}" class="contact-link">
+                        <span>📧</span> {{email}}
+                    </a>
+                    {{/if}}
+                    {{#if github}}
+                    <a href="{{github}}" class="contact-link" target="_blank">
+                        <span>💻</span> GitHub
+                    </a>
+                    {{/if}}
+                    {{#if linkedin}}
+                    <a href="{{linkedin}}" class="contact-link" target="_blank">
+                        <span>💼</span> LinkedIn
+                    </a>
+                    {{/if}}
+                    {{#if twitter}}
+                    <a href="{{twitter}}" class="contact-link" target="_blank">
+                        <span>🐦</span> Twitter
+                    </a>
+                    {{/if}}
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 {{name}}. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>

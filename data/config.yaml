@@ -1,0 +1,48 @@
+# Personal Information
+name: "Your Name"
+title: "Software Developer"
+tagline: "Building amazing web applications and solving complex problems"
+
+# Contact Information
+email: "your.email@example.com"
+github: "https://github.com/yourusername"
+linkedin: "https://linkedin.com/in/yourusername"
+twitter: "https://twitter.com/yourusername"
+
+# Skills
+skills:
+  - category: "Frontend Development"
+    items: "HTML, CSS, JavaScript, React, Vue.js, Tailwind CSS"
+
+  - category: "Backend Development"
+    items: "Node.js, Python, Express, Django, REST APIs"
+
+  - category: "Database & Tools"
+    items: "PostgreSQL, MongoDB, Git, Docker, AWS"
+
+  - category: "Other"
+    items: "TypeScript, GraphQL, CI/CD, Agile, Test-Driven Development"
+
+# Experience
+experience:
+  - position: "Senior Software Developer"
+    company: "Tech Company Inc."
+    period: "2022 - Present"
+    description: "Leading development of web applications using React and Node.js. Mentoring junior developers and implementing best practices for code quality and testing."
+
+  - position: "Software Developer"
+    company: "Startup Co."
+    period: "2020 - 2022"
+    description: "Developed and maintained multiple full-stack applications. Collaborated with design and product teams to deliver user-friendly solutions."
+
+  - position: "Junior Developer"
+    company: "Digital Agency"
+    period: "2018 - 2020"
+    description: "Built responsive websites and web applications for clients. Learned modern development practices and agile methodologies."
+
+# Education
+education:
+  - degree: "Bachelor of Science in Computer Science"
+    institution: "University Name"
+    year: "2018"
+    description: "Focused on software engineering, algorithms, and web development"
